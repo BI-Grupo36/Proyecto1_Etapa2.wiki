@@ -23,3 +23,5 @@ Welcome to the Proyecto1_Etapa2 wiki!
 ## Informe
 
 # Datos:
+[Resultados fase de entendimiento y preparación](https://github.com/BI-Grupo36/Proyecto1_Etapa2/blob/main/Etapa%202.csv)
+
