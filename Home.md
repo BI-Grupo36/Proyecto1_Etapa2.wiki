@@ -21,6 +21,7 @@ Welcome to the Proyecto1_Etapa2 wiki!
 [Presentación etapa 2](https://github.com/BI-Grupo36/Proyecto1_Etapa2/blob/main/Etapa%202.pdf)
 
 ## Informe
+[Informe etapa 2](https://github.com/BI-Grupo36/Proyecto1_Etapa2/blob/main/Informe_Proyecto_1_Etapa_2.pdf)
 
 # Datos:
 [Resultados fase de entendimiento y preparación](https://github.com/BI-Grupo36/Proyecto1_Etapa2/blob/main/Etapa%202.csv)
